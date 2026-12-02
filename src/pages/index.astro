@@ -21,21 +21,21 @@ const cases = [
     title: "Lumo：两张测速图能比什么？",
     lane: "读者提供原图",
     code: "广州移动 / 长沙电信",
-    detail: "两张图的运营商和带宽不同。先看测试条件，再核对 AnyTLS 支持和节点扣量倍率。",
+    detail: "广州移动用 1Gbps，长沙电信用 2Gbps。两张图不能直接比快慢。",
     href: entry("lumo"),
   },
   {
     title: "榴莲云：VLESS 测速与订阅是两回事",
     lane: "服务商提供截图",
     code: "VLESS / 多地区样本",
-    detail: "图中记录了节点与测试结果。换到自己常用的客户端，仍要确认订阅能导入。",
+    detail: "同一张图里，有速度较快的香港节点，也有两条 0.00B 的结果。",
     href: entry("liulianyun"),
   },
   {
     title: "神行加速：测速成功，平台不一定能用",
     lane: "服务商提供检测图",
     code: "日本节点 / 平台检测",
-    detail: "把节点测速和平台访问分开看，再确认第三方客户端的订阅从哪领。",
+    detail: "日本组有不到 1MB 的节点，美国组的 Disney+ 检测出现过失败。",
     href: entry("shenxing"),
   },
 ];
@@ -52,23 +52,22 @@ const questions = [
     <section class="lab-hero" aria-labelledby="lab-title">
       <div class="lab-identity">
         <span class="lab-kicker"><span aria-hidden="true"></span> Ermaozi / 网络观察室</span>
-        <h1 id="lab-title">测速图怎么读，<br class="desktop-break" />连不上怎么查</h1>
-        <p>对比机场时，先弄清截图在哪测、怎么测。遇到连不上的问题，从现象进去查，不用翻整站文章。</p>
+        <h1 id="lab-title">机场测速与故障排查</h1>
+        <p>这里收录机场测速原图，也写订阅更新失败、节点超时和网页反复弹验证码时怎么查。</p>
         <div class="lab-actions">
-          <a class="lab-primary" href="#evidence">查看测速样本 <span aria-hidden="true">↓</span></a>
+          <a class="lab-primary" href="#evidence">查看测速原图 <span aria-hidden="true">↓</span></a>
           <a class="lab-secondary" href="#diagnose">按症状排查 <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <aside class="lab-sheet" aria-labelledby="sheet-title">
-        <p class="lab-index">复测工具 / CSV</p>
-        <h2 id="sheet-title">晚高峰测速记录表</h2>
-        <p>固定设备、运营商和节点，在相同时段记录结果。连接超时也记一笔，别只存最快的一张图。</p>
+        <h2 id="sheet-title">测速记录表</h2>
+        <p>用同一台设备、同一条线路在晚高峰多测几次。连不上的次数也记下来。</p>
         <dl>
           <div><dt>环境</dt><dd>日期、运营商、接入方式、设备</dd></div>
           <div><dt>节点</dt><dd>地区、协议、客户端版本</dd></div>
           <div><dt>读数</dt><dd>延迟、丢包、下载、访问结果</dd></div>
         </dl>
-        <a href="/network-test-log.csv" download>下载空白表 <span aria-hidden="true">↘</span></a>
+        <a href="/network-test-log.csv" download>下载 CSV <span aria-hidden="true">↘</span></a>
       </aside>
     </section>
 
@@ -87,8 +86,8 @@ const questions = [
 
     <section id="evidence" class="lab-block" aria-labelledby="evidence-title">
       <div class="lab-section-head">
-        <h2 id="evidence-title">测速样本档案</h2>
-        <p>先看原图来自谁，再看能用来比较什么。</p>
+        <h2 id="evidence-title">测速原图</h2>
+        
       </div>
       <ul class="lab-cases">
         {cases.map(item => (

@@ -70,6 +70,9 @@ const isActive = (path: string) => {
         <!-- Desktop links (always visible on sm+) -->
         <ul class="hidden sm:flex sm:flex-row sm:items-center sm:gap-1">
           <li>
+            <a href="/#diagnose" class="nav-link">观察室</a>
+          </li>
+          <li>
             <a
               href="/posts"
               class:list={["nav-link", { "nav-active": isActive("/posts") }]}
@@ -182,6 +185,10 @@ const isActive = (path: string) => {
       <div class="mobile-menu-panel relative mt-2 w-full mx-auto rounded-2xl border border-white/10 dark:border-white/5 overflow-hidden shadow-2xl">
         <div class="mobile-menu-inner">
           <nav class="mobile-nav-links">
+            <a href="/#diagnose" class="mobile-nav-link" style="--i:0">
+              <span class="mobile-nav-indicator"></span>
+              <span>观察室</span>
+            </a>
             <a
               href="/posts"
               class:list={["mobile-nav-link", { active: isActive("/posts") }]}

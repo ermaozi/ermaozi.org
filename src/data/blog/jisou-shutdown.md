@@ -22,6 +22,7 @@ tags:
 ## 还想搜群组，可以试这三个入口
 
 - <a href="https://t.me/smss?start=spread_1453425105" rel="sponsored nofollow">神马搜索机器人</a>：在 Telegram 打开后点 Start，发群名、频道名或关键词。
+- [神马搜索群 @shmsos](https://t.me/shmsos)：群里也有神马搜索机器人。
 - <a href="https://t.me/kuai?start=a_O1BY2O" rel="sponsored nofollow">快搜机器人</a>：知道具体名称时，先搜全称；结果少再缩短关键词。
 - [快搜搜索群入口](https://t.me/kuaiso12)：想在群里找信息可以试这个地址。打不开时，先用上面的机器人搜，不必安装别人发来的客户端。
 

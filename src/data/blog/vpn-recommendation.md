@@ -50,7 +50,7 @@ tags:
 | 23 | [闪狐云](/posts/闪狐云/) | 20元 120G/月 | 是 | 无 |
 | 24 | [极连云](/posts/极连云/) | 96元 60GB/年 | 否 | 有 |
 | 25 | [唯兔云](/posts/唯兔云/) | 79.9元 45GB/年 | 否 | 有 |
-| 26 | [Danke](/posts/danke/) | 3元 88GB/月 | 否 | 有 |
+| 26 | [Danke](/posts/danke/) | 已停止推广，<a href="https://goflybit.com/#/register?code=7h1NCdM7" rel="sponsored nofollow noopener">前往 FlyBit</a> | — | — |
 | 27 | [CyberGuard](/posts/cyberguard/) | 18元 100G/月 | 否 | 有 |
 | 28 | [TNT](/posts/tnt/) | 30元 60GB/季 | 否 | 无 |
 | 29 | [锦云](/posts/jinyun-airport/) | 6元 50GB（月付） | 是 | 有 |

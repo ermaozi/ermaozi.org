@@ -71,7 +71,7 @@ tags:
 | 44 | [瞬云](/posts/瞬云/) | 8.25元 59G/月 | 是 | 无 |
 | 45 | [秒秒云](/posts/miaomiaoyun-airport/) | 14元 128GB/月 | 是 | 有 |
 | 46 | [跨界云](/posts/kuajiecloud-airport/) | 20元 120GB/月 | 是 | 无 |
-| 47 | [Firefly](/posts/firefly-airport/) | 96元 60GB/月（年付） | 是 | 有 |
+| 47 | [Firefly](/posts/firefly-airport/) | 96元 60GB/月（年付） | 否 | 有 |
 | 48 | [浪网](/posts/wangwang-airport/) | 30元 150GB/月 | 否 | 有 |
 | 49 | [梯子云（LadderCloud）](/posts/laddercloud/) | 25元 125GB/月 | 是 | 有 |
 | 50 | [无忧链接](/posts/wuyoulink/) | 12.92元 100GB/月 | 是 | 有 |

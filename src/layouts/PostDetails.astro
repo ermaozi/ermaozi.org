@@ -10,6 +10,7 @@ import BackButton from "@/components/BackButton.astro";
 import BackToTopButton from "@/components/BackToTopButton.astro";
 import GalleryEmbed from "@/components/GalleryEmbed.astro";
 import AirportReadingPath from "@/components/AirportReadingPath.astro";
+import AirportCompareFilters from "@/components/AirportCompareFilters.astro";
 import { getPath } from "@/utils/getPath";
 import { slugifyStr } from "@/utils/slugify";
 import { SITE } from "@/config";
@@ -96,9 +97,9 @@ const nextPost =
     data-pagefind-body
   >
     <!-- Post header section -->
-    <header class="post-header relative mb-10 text-center">
+    <header class:list={["post-header relative text-center", post.id === "vpn-recommendation" ? "mb-5" : "mb-10"]}>
       <div class="post-hero-bg"></div>
-      <div class="relative z-10 rounded-3xl border border-border/20 bg-muted/5 px-6 py-8 backdrop-blur-md sm:px-10 sm:py-12">
+      <div class:list={["relative z-10 rounded-3xl border border-border/20 bg-muted/5 px-6 backdrop-blur-md sm:px-10", post.id === "vpn-recommendation" ? "py-5 sm:py-6" : "py-8 sm:py-12"]}>
         <!-- Title -->
         <h1
           transition:name={slugifyStr(title.replaceAll(".", "-"))}
@@ -212,6 +213,7 @@ const nextPost =
       id="article"
       class="app-prose mt-8 w-full max-w-app prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"
     >
+      {post.id === "vpn-recommendation" && <AirportCompareFilters />}
       <Content components={{ GalleryEmbed }} />
     </article>
 

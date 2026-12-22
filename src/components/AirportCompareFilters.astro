@@ -1,0 +1,76 @@
+<section class="compare-filters" data-compare-filters aria-labelledby="compare-filter-label" hidden>
+  <h2 id="compare-filter-label">快速筛选</h2>
+  <div class="compare-controls">
+    <label>机场名称<input data-compare-search type="search" placeholder="例如 XSUS" autocomplete="off" /></label>
+    <label>通用订阅<select data-compare-universal><option value="">全部</option><option value="是">支持</option><option value="否">不支持</option><option value="unknown">待核</option></select></label>
+    <label>不限时包<select data-compare-once><option value="">全部</option><option value="有">资料列有</option><option value="无">资料列无</option><option value="unknown">待核</option></select></label>
+  </div>
+  <div class="compare-status">
+    <p data-compare-count role="status" aria-live="polite"></p>
+    <button data-compare-reset type="button">清除筛选</button>
+    <a href="#当前机场快速筛选">查看结果 ↓</a>
+  </div>
+  <p class="compare-footnote">这里只筛资料字段。套餐周期不能直接比较，不按「折合月价」混排。</p>
+</section>
+<style>
+  .compare-filters {margin:0 0 1rem;padding:1rem;border:1px solid var(--color-border);border-radius:.8rem;background:var(--color-background);}
+  .compare-filters h2 {margin:0 0 .65rem;font-size:1.15rem;}
+  .compare-controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:.65rem}
+  .compare-controls label{font-size:.85rem;font-weight:600;display:flex;flex-direction:column;min-width:0;gap:.2rem}
+  .compare-controls input,.compare-controls select{width:100%;min-height:44px;border:1px solid var(--color-border);border-radius:.45rem;padding:.5rem;color:var(--color-foreground);background:var(--color-background);}
+  .compare-status{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-top:.65rem}
+  .compare-status button,.compare-status a{min-height:44px;display:inline-flex;align-items:center;color:var(--color-accent);font-weight:650;padding:.25rem .4rem;cursor:pointer;}
+  .compare-status p,.compare-footnote {margin:0;font-size:.8rem;}
+  .compare-footnote{opacity:.85;margin-top:.4rem}
+  @media(max-width:640px){.compare-controls{grid-template-columns:1fr 1fr}.compare-controls label:first-child{grid-column:1/-1}}
+  :global(#article table tbody tr[data-compare-hidden]){display:none!important}
+</style>
+<script>
+  function mountCompare() {
+    const panel = document.querySelector<HTMLElement>("[data-compare-filters]");
+    if (!panel || panel.dataset.ready) return;
+    const table = [...document.querySelectorAll<HTMLTableElement>("#article table")].find(item => {
+      const heads = item.querySelectorAll("thead th");
+      return heads.length === 5 && heads[1]?.textContent?.includes("名称与详情");
+    });
+    const search = panel.querySelector<HTMLInputElement>("[data-compare-search]");
+    const universal = panel.querySelector<HTMLSelectElement>("[data-compare-universal]");
+    const once = panel.querySelector<HTMLSelectElement>("[data-compare-once]");
+    const status = panel.querySelector<HTMLElement>("[data-compare-count]");
+    const reset = panel.querySelector<HTMLButtonElement>("[data-compare-reset]");
+    if (!table || !search || !universal || !once || !status || !reset) return;
+    const rows = [...table.querySelectorAll<HTMLTableRowElement>("tbody tr")];
+    if (!rows.length) return;
+    const normalize = (s: string) => s.normalize("NFKC").toLowerCase().trim();
+    const matches = (cell: string, value: string, yes: string, no: string) => {
+      if (!value) return true;
+      if (value === "unknown") return !cell.startsWith(yes) && !cell.startsWith(no);
+      return cell.startsWith(value);
+    };
+    function update() {
+      const query = normalize(search!.value);
+      let visible=0;
+      rows.forEach(row => {
+        const name = normalize(row.cells[1]?.textContent || "");
+        const sub = row.cells[3]?.textContent?.trim() || "";
+        const pack = row.cells[4]?.textContent?.trim() || "";
+        const show = name.includes(query) && matches(sub, universal!.value, "是", "否") && matches(pack, once!.value, "有", "无");
+        if (show) { row.removeAttribute("data-compare-hidden"); visible++; }
+        else row.setAttribute("data-compare-hidden", "");
+      });
+      status!.textContent = `显示 ${visible} / ${rows.length} 家${visible ? "" : "，请调整筛选条件"}`;
+    }
+    const filter = new URLSearchParams(location.search).get("filter");
+    if (filter === "once") once.value="有";
+    if (filter === "universal") universal.value="是";
+    search.addEventListener("input",update);
+    universal.addEventListener("change",update);
+    once.addEventListener("change",update);
+    reset.addEventListener("click",()=>{search!.value="";universal!.value="";once!.value="";update();search!.focus()});
+    panel.dataset.ready="true";
+    panel.hidden=false;
+    update();
+  }
+  mountCompare();
+  document.addEventListener("astro:page-load",mountCompare);
+</script>

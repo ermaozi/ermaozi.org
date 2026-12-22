@@ -46,16 +46,17 @@ const questions = [
 ];
 ---
 
-<Layout title="网络观察室 · Ermaozi" description="查看机场测速原图和记录条件，按实际症状排查 VPN、Clash、DNS 和节点问题。附可下载的测速记录表。">
+<Layout title="机场推荐与测速观察 · Ermaozi" description="对比机场套餐价格、通用订阅与不限时流量包，查看真实来源的测速原图、线路限制及 VPN、Clash 连接故障排查。">
   <Header />
   <main id="main-content" data-layout="index" class="app-layout lab">
     <section class="lab-hero" aria-labelledby="lab-title">
       <div class="lab-identity">
         <span class="lab-kicker"><span aria-hidden="true"></span> Ermaozi / 网络观察室</span>
-        <h1 id="lab-title">机场测速与故障排查</h1>
-        <p>这里收录机场测速原图，也写订阅更新失败、节点超时和网页反复弹验证码时怎么查。</p>
+        <h1 id="lab-title">机场怎么选？<br />先对比，再测速</h1>
+        <p>预算、流量和订阅方式先放在一张表里对比。再看测速原图及故障案例，判断是否适合自己的网络。</p>
         <div class="lab-actions">
-          <a class="lab-primary" href="#evidence">查看测速原图 <span aria-hidden="true">↓</span></a>
+          <a class="lab-primary" href={entry("vpn-recommendation")}>查机场套餐与价格 <span aria-hidden="true">→</span></a>
+          <a class="lab-secondary" href="#evidence">看测速原图 <span aria-hidden="true">↓</span></a>
           <a class="lab-secondary" href="#diagnose">按症状排查 <span aria-hidden="true">↓</span></a>
         </div>
       </div>
@@ -69,6 +70,16 @@ const questions = [
         </dl>
         <a href="/network-test-log.csv" download>下载 CSV <span aria-hidden="true">↘</span></a>
       </aside>
+    </section>
+
+    <section id="compare" class="lab-block lab-compare" aria-labelledby="compare-title">
+      <div class="lab-section-head"><h2 id="compare-title">按需求选机场</h2><a href={entry("vpn-recommendation")}>完整候选表 →</a></div>
+      <ul class="lab-choices">
+        <li><a href={entry("vpn-recommendation")}><strong>套餐预算</strong><span>查入门套餐、计费周期与流量，按实际支出做决定。</span></a></li>
+        <li><a href={entry("vpn-recommendation") + "?filter=once"}><strong>不限时流量包</strong><span>偶尔使用，优先查资料中列有不限时包的机场。</span></a></li>
+        <li><a href={entry("vpn-recommendation") + "?filter=universal"}><strong>通用订阅</strong><span>先筛可导入第三方客户端的候选，再确认设备兼容。</span></a></li>
+      </ul>
+      <p class="lab-caption">价格是资料记录，不是实时结算价；实际购买前核对周期、协议和有效性。</p>
     </section>
 
     <section id="diagnose" class="lab-block" aria-labelledby="diag-title">
@@ -151,6 +162,13 @@ const questions = [
   .lab-sheet dd { color: var(--quiet); }
   .lab-sheet a, .lab-section-head > a, .lab-utility > a { color: var(--link); text-decoration: underline; text-underline-offset: .22em; font-weight: 700; }
   .lab-sheet a { display: inline-flex; align-items: center; min-height: 44px; gap: .3rem; }
+  .lab-choices { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem; }
+  .lab-choices li { border:1px solid var(--line); border-radius:.7rem;background:var(--paper);min-width:0; }
+  .lab-choices a {display:flex;flex-direction:column;gap:.45rem;padding:1rem;min-height:100%; }
+  .lab-choices strong { color:var(--link);font-size:1.05rem; }
+  .lab-choices span,.lab-caption { color:var(--quiet);font-size:.88rem;line-height:1.6; }
+  .lab-caption { margin-top:.55rem; }
+  @media (max-width:720px) { .lab-choices {grid-template-columns:1fr;} }
   .lab-block { margin: 0 0 2.55rem; }
   .lab-section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem 1rem; margin-bottom: .75rem; }
   .lab-section-head p { font-size: .92rem; }

@@ -1,6 +1,6 @@
 ---
-title: "2026 AI 会员订阅观察：ChatGPT、Claude 和 Gemini 付款失败怎么办？"
-description: "ChatGPT Plus/Pro、Claude Pro/Max、Gemini 和 Grok 官方订阅入口，付款被拒、重复扣费、第三方代充与 Claude 身份验证的排查笔记。"
+title: "2026 AI 会员代充与订阅观察：ChatGPT、Claude、Gemini、Grok 怎么选？"
+description: "ChatGPT Plus、Claude Pro、Gemini Pro 和 Grok 个人号第三方会员代充报价与官方订阅入口，附付款失败、本人身份验证和续费避坑。"
 pubDatetime: "2026-12-23"
 author: Ermaozi
 tags:
@@ -16,12 +16,27 @@ tags:
 
 如果你正准备给自己的 AI 账号开会员，可以先从下面三件事查起：服务是否在实际所在地区提供、账号能否看到付费选项、付款方式是否受支持。
 
-## 四款 AI 怎样订阅？
+## 个人号会员代充：四款商品怎么选？
+
+如果你实际居住在境外，符合 AI 平台的服务地区和付款资格，但希望多比较一种付款渠道，可以看看下面四个第三方会员商品。**这是独立商家的代充服务，并非 AI 平台官方授权渠道；商家不向中国大陆地区用户提供服务。** 不满足平台及商家资格时，不应下单。
+
+| 会员商品 | 商家公开美元报价 | 购买前必须确认 |
+| --- | --- | --- |
+| ChatGPT Plus · <a href="https://aiyuantou.shop/item/1000038?from=466773" rel="sponsored noopener">查看商品</a> | 卡充 $16.85 / iOS $18.79 | 30 天覆盖；旧 iOS 订阅需过期 72 小时；覆盖原订阅会丢失剩余天数；封禁不保 |
+| Claude Pro · <a href="https://aiyuantou.shop/item/1000082?from=466773" rel="sponsored noopener">查看商品</a> | $19.23/月 | 商家要求账号在 9 月 15 日前注册，已由本人完成官方身份验证且无旧订阅；激活及退款不作保证 |
+| Gemini Pro · <a href="https://aiyuantou.shop/item/1000076?from=466773" rel="sponsored noopener">查看商品</a> | $20.72/月 | 30 天覆盖、封禁不保；存储容量以本人账号实际展示为准 |
+| Grok · <a href="https://aiyuantou.shop/item/1000002?from=466773" rel="sponsored noopener">查看商品</a> | Plus $10.14 / Premium $32.50 / Super $104.07 / Ultra $200.98 | 30 天覆盖、封禁不保；档位与权益以实际结算及账号页面为准 |
+
+以上是 2026 年 12 月 23 日商家公开报价。商家称 USDT 付款手续费为 0%、支付宝为 4%，实付金额以结算页面为准。建议先阅读[商家协议](https://aiyuantou.shop/user/help/article.21)，确认真实地区资格、商品规则及售后条件；本站可能通过上述推广入口获得佣金。未自行完成购买测试。
+
+下单前，先确保账号由自己掌控、本人符合服务条件、旧订阅状态正确。**不要把身份验证链接、账号密码、会话令牌或验证码交给第三方。** 若商品的操作要求涉及此类信息，就不要继续。
+
+## 四款 AI 怎样官方订阅？
 
 | 产品 | 官方入口 | 购买前看什么 |
 | --- | --- | --- |
 | ChatGPT Go、Plus、Pro | [ChatGPT](https://chatgpt.com/) | 登录自己的账号，查看升级选项；可用档位和支付方式因地区而异 |
-| Claude Pro、Max | [Claude](https://claude.ai/) | 查看账号套餐、账单地区及是否需要身份验证 |
+| Claude Pro、Max、Ultra | [Claude](https://claude.ai/) | 查看账号套餐、账单地区及是否需要身份验证 |
 | Gemini / Google AI Plus、Pro、Ultra | [Google AI 套餐](https://one.google.com/about/google-ai-plans/) | 核对 Google 账号、存储空间、AI 功能及续费价格 |
 | Grok | [Grok 官方套餐](https://x.ai/pricing) | 核对网页订阅与其他渠道是否为同一套餐，避免重复收费 |
 

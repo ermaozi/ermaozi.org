@@ -1,7 +1,7 @@
 ---
 title: 2026 机场推荐：69 家套餐对比
 description: 对比 69 家机场资料中的入门价格、通用订阅及不限时流量包，按预算和客户端选择候选，附风险记录与 3 至 7 天实际测试方法。
-pubDatetime: "2026-02-24"
+pubDatetime: "2026-12-31"
 modDatetime: '2026-12-31'
 author: Ermaozi
 featured: true
@@ -56,43 +56,43 @@ tags:
 | 36 | [Lumo](/posts/lumo/) | 119元/年365GiB/年；29元/月150GiB/月（资料价） | 需核客户端版本 | 未确认 |
 | 37 | [跨界云](/posts/kuajiecloud-airport/) | 20元 120GB/月 | 是 | 无 |
 | 38 | [榴莲云](/posts/liulianyun/) 新上 | 24元 140GB/月；96元/年，60GB/月 | 是 | 有 |
-| 39 | [山水云](/posts/山水云/) | 14.99元 100G/月 | 是 | 有 |
-| 40 | [光年梯](/posts/光年梯/) | 18元 110G/月 | 否 | 无 |
-| 41 | [神行加速](/posts/shenxing/) 新上 | 96元/年，60GB/月；23元120GB/月 | 否 | 无 |
-| 42 | [云图高速](/posts/yuntu-airport/) 新上 | 25元 150GB/月 | 是 | 有 |
-| 43 | [秒秒云](/posts/miaomiaoyun-airport/) | 14元 128GB/月 | 是 | 有 |
-| 44 | [隐形人](/posts/invisible-airport/) | 24元 144GB/月 | 是 | 有 |
-| 45 | [Firefly](/posts/firefly-airport/) | 96元 60GB/月（年付） | 否 | 有 |
-| 46 | [梦想云](/posts/梦想云/) | 8.8元 100GB/月 | 否 | 无 |
-| 47 | [二猫云](/posts/ermaoyun/) | 16元 100G/月 | 否 | 有 |
-| 48 | [一翻云](/posts/一翻云/) | 30元 150G/月 | 否 | 有 |
-| 49 | [寰宇云](/posts/huanyuyun/) | 18元 150GB/月 | 是 | 有 |
-| 50 | [superbiu](/posts/superbiu/) | 26元50GB/月（12/15 主站记录） | 否 | 无 |
-| 51 | [浪网](/posts/wangwang-airport/) | 30元 150GB/月 | 否 | 有 |
-| 52 | [可信云](/posts/kexinyun/) | 9元 45GB/月 | 否 | 有 |
-| 53 | [sogo云](/posts/sogoyun/) | 20元 150G/月 | 否 | 有 |
-| 54 | [边缘节点](/posts/bianyuanjiedian/) | 9元/月(年付45G) | 否 | 有 |
-| 55 | [掌中世界](/posts/掌中世界/) | 27元 150GB/30天（12/17 历史记录） | 否 | 有 |
-| 56 | [光速云](/posts/光速云/) | 99元 59GB/年 | 否 | 有 |
+| 39 | [暮光加速](/posts/twilight-airport/) | 20元 120GB/月 | 是 | 有 |
+| 40 | [山水云](/posts/山水云/) | 14.99元 100G/月 | 是 | 有 |
+| 41 | [光年梯](/posts/光年梯/) | 18元 110G/月 | 否 | 无 |
+| 42 | [神行加速](/posts/shenxing/) 新上 | 96元/年，60GB/月；23元120GB/月 | 否 | 无 |
+| 43 | [云图高速](/posts/yuntu-airport/) 新上 | 25元 150GB/月 | 是 | 有 |
+| 44 | [秒秒云](/posts/miaomiaoyun-airport/) | 14元 128GB/月 | 是 | 有 |
+| 45 | [隐形人](/posts/invisible-airport/) | 24元 144GB/月 | 是 | 有 |
+| 46 | [Firefly](/posts/firefly-airport/) | 96元 60GB/月（年付） | 否 | 有 |
+| 47 | [梦想云](/posts/梦想云/) | 8.8元 100GB/月 | 否 | 无 |
+| 48 | [二猫云](/posts/ermaoyun/) | 16元 100G/月 | 否 | 有 |
+| 49 | [一翻云](/posts/一翻云/) | 30元 150G/月 | 否 | 有 |
+| 50 | [寰宇云](/posts/huanyuyun/) | 18元 150GB/月 | 是 | 有 |
+| 51 | [superbiu](/posts/superbiu/) | 26元50GB/月（12/15 主站记录） | 否 | 无 |
+| 52 | [浪网](/posts/wangwang-airport/) | 30元 150GB/月 | 否 | 有 |
+| 53 | [可信云](/posts/kexinyun/) | 9元 45GB/月 | 否 | 有 |
+| 54 | [sogo云](/posts/sogoyun/) | 20元 150G/月 | 否 | 有 |
+| 55 | [边缘节点](/posts/bianyuanjiedian/) | 9元/月(年付45G) | 否 | 有 |
+| 56 | [掌中世界](/posts/掌中世界/) | 27元 150GB/30天（12/17 历史记录） | 否 | 有 |
+| 57 | [光速云](/posts/光速云/) | 99元 59GB/年 | 否 | 有 |
 
 <details data-compare-group="unverified">
-<summary>暂未核实的机场（11 家，展开查看）</summary>
+<summary>暂未核实的机场（10 家，展开查看）</summary>
 
 以下入口的近期资料有待核实，暂不列在默认推荐列表；这不代表服务已停运。购买前请仔细核对。
 
 | 序号 | 名称与详情 | 套餐资料价 | 通用订阅 | 不限时套餐 |
 | ---: | --- | --- | :---: | :---: |
-| 57 | [迅达](/posts/迅达/) | 15元 120G/月 | 否 | 无 |
-| 58 | [唯兔云](/posts/唯兔云/) | 旧资料 79.9元/年、每月45GB，现价未核 | 否 | 有 |
-| 59 | [CyberGuard](/posts/cyberguard/) | 18元 100G/月 | 否 | 有 |
-| 60 | [白羊星](/posts/白羊星/) | 12元 100G/月 | 否 | 有 |
-| 61 | [瞬云](/posts/瞬云/) | 8.25元 59G/月 | 是 | 无 |
-| 62 | [99吧](/posts/99吧/) | 9.9元 70GB/月 | 否 | 有 |
-| 63 | [Aladdin](/posts/aladdin/) | 30元 390G/半年 | 否 | 无 |
-| 64 | [好鸭云](/posts/好鸭云/) | 12元 100G/月 | 否 | 无 |
-| 65 | [xxai](/posts/xxai/) | 16.9元 100G/月 | 否 | 有 |
-| 66 | [快狸](/posts/kuaili/) | 10元 30G/月 | 否 | 有 |
-| 67 | [暮光加速](/posts/twilight-airport/) | 20元 120GB/月 | 是 | 有 |
+| 58 | [迅达](/posts/迅达/) | 15元 120G/月 | 否 | 无 |
+| 59 | [唯兔云](/posts/唯兔云/) | 旧资料 79.9元/年、每月45GB，现价未核 | 否 | 有 |
+| 60 | [CyberGuard](/posts/cyberguard/) | 18元 100G/月 | 否 | 有 |
+| 61 | [白羊星](/posts/白羊星/) | 12元 100G/月 | 否 | 有 |
+| 62 | [瞬云](/posts/瞬云/) | 8.25元 59G/月 | 是 | 无 |
+| 63 | [99吧](/posts/99吧/) | 9.9元 70GB/月 | 否 | 有 |
+| 64 | [Aladdin](/posts/aladdin/) | 30元 390G/半年 | 否 | 无 |
+| 65 | [好鸭云](/posts/好鸭云/) | 12元 100G/月 | 否 | 无 |
+| 66 | [xxai](/posts/xxai/) | 16.9元 100G/月 | 否 | 有 |
+| 67 | [快狸](/posts/kuaili/) | 10元 30G/月 | 否 | 有 |
 
 </details>
 

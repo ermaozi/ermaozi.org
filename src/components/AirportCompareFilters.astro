@@ -24,12 +24,16 @@
   .compare-footnote{opacity:.85;margin-top:.4rem}
   @media(max-width:640px){.compare-controls{grid-template-columns:1fr 1fr}.compare-controls label:first-child{grid-column:1/-1}}
   :global(#article table tbody tr[data-compare-hidden]){display:none!important}
+  :global(#article details[data-compare-group]){margin:1rem 0;padding:.65rem .85rem;border:1px solid var(--color-border);border-radius:.65rem;min-width:0}
+  :global(#article details[data-compare-group] summary){cursor:pointer;font-weight:650;min-height:44px;line-height:1.6;padding:.5rem 0;color:var(--color-accent)}
+  :global(#article details[data-compare-group] summary:focus-visible){outline:2px solid var(--color-accent);outline-offset:3px}
+  :global(#article details[data-compare-group][hidden]){display:none!important}
 </style>
 <script>
   function mountCompare() {
     const panel = document.querySelector<HTMLElement>("[data-compare-filters]");
     if (!panel || panel.dataset.ready) return;
-    const table = [...document.querySelectorAll<HTMLTableElement>("#article table")].find(item => {
+    const tables = [...document.querySelectorAll<HTMLTableElement>("#article table")].filter(item => {
       const heads = item.querySelectorAll("thead th");
       return heads.length === 5 && heads[1]?.textContent?.includes("名称与详情");
     });
@@ -38,8 +42,9 @@
     const once = panel.querySelector<HTMLSelectElement>("[data-compare-once]");
     const status = panel.querySelector<HTMLElement>("[data-compare-count]");
     const reset = panel.querySelector<HTMLButtonElement>("[data-compare-reset]");
-    if (!table || !search || !universal || !once || !status || !reset) return;
-    const rows = [...table.querySelectorAll<HTMLTableRowElement>("tbody tr")];
+    if (!tables.length || !search || !universal || !once || !status || !reset) return;
+    const rows = tables.flatMap(table => [...table.querySelectorAll<HTMLTableRowElement>("tbody tr")]);
+    const groups = [...document.querySelectorAll<HTMLDetailsElement>("#article details[data-compare-group]")];
     if (!rows.length) return;
     const normalize = (s: string) => s.normalize("NFKC").toLowerCase().trim();
     const matches = (cell: string, value: string, yes: string, no: string) => {
@@ -49,16 +54,30 @@
     };
     function update() {
       const query = normalize(search!.value);
-      let visible=0;
+      const active = Boolean(query || universal!.value || once!.value);
+      let mainVisible = 0;
+      let foldedVisible = 0;
       rows.forEach(row => {
         const name = normalize(row.cells[1]?.textContent || "");
         const sub = row.cells[3]?.textContent?.trim() || "";
         const pack = row.cells[4]?.textContent?.trim() || "";
         const show = name.includes(query) && matches(sub, universal!.value, "是", "否") && matches(pack, once!.value, "有", "无");
-        if (show) { row.removeAttribute("data-compare-hidden"); visible++; }
+        if (show) {
+          row.removeAttribute("data-compare-hidden");
+          if (row.closest("details[data-compare-group]")) foldedVisible++;
+          else mainVisible++;
+        }
         else row.setAttribute("data-compare-hidden", "");
       });
-      status!.textContent = `显示 ${visible} / ${rows.length} 家${visible ? "" : "，请调整筛选条件"}`;
+      groups.forEach(group => {
+        const hasMatch = Boolean(group.querySelector("tbody tr:not([data-compare-hidden])"));
+        group.hidden = active && !hasMatch;
+        group.open = active && hasMatch;
+      });
+      const total = mainVisible + foldedVisible;
+      status!.textContent = active
+        ? `匹配 ${total} / ${rows.length} 条（主表 ${mainVisible} 条，其他 ${foldedVisible} 条）${total ? "" : "，请调整筛选条件"}`
+        : `主表 ${mainVisible} 家，另有 ${foldedVisible} 条折叠资料`;
     }
     const filter = new URLSearchParams(location.search).get("filter");
     if (filter === "once") once.value="有";

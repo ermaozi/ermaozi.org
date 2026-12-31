@@ -2,7 +2,7 @@
 title: 2026 机场推荐：69 家套餐对比
 description: 对比 69 家机场资料中的入门价格、通用订阅及不限时流量包，按预算和客户端选择候选，附风险记录与 3 至 7 天实际测试方法。
 pubDatetime: "2026-02-24"
-modDatetime: '2026-12-28'
+modDatetime: '2026-12-31'
 author: Ermaozi
 featured: true
 tags:
@@ -23,72 +23,90 @@ tags:
 | 3 | [xxyun](/posts/xxyun/) | 9.99元100GB/月（12/15 主站记录） | 待核 | 有（11/23套餐图） |
 | 4 | [网际快车](/posts/网际快车/) | 24元 100GB 不限时；6.8元20GB试用（12/15） | 是 | 有 |
 | 5 | [cocoduck](/posts/cocoduck/) | 17元 100GB/月（12/28 官网标价） | 是 | 待核 |
-| 6 | [阿达西](/posts/阿达西/) | 3元 10GB/30天（12/15 主站记录） | 否 | 有 |
-| 7 | [冲上云霄](/posts/冲上云霄/) | 旧资料 5元80G/30天，现价未核 | 是 | 有 |
-| 8 | [u1s1](/posts/机场推荐u1s1/) | 20元 120G/月 | 是 | 无 |
-| 9 | [大哥云](/posts/大哥云/) | 19.9元 100G/月 | 是 | 无 |
+| 6 | [老头vpn](/posts/老头vpn/) | 25元 150G/月 | 否 | 无 |
+| 7 | [阿达西](/posts/阿达西/) | 3元 10GB/30天（12/15 主站记录） | 否 | 有 |
+| 8 | [百变小樱](/posts/百变小樱/) | 15元 100G/30天 | 是 | 无 |
+| 9 | [冲上云霄](/posts/冲上云霄/) | 旧资料 5元80G/30天，现价未核 | 是 | 有 |
 | 10 | [龙猫云](/posts/龙猫云/) | 15元 100G/月 | 是 | 无 |
-| 11 | [迅达](/posts/迅达/) | 15元 120G/月 | 否 | 无 |
-| 12 | [星岛梦](/posts/星岛梦/) | 16元 100G/月 | 否 | 有 |
-| 13 | [uuone](/posts/uuone/) | 19元 150GB/月 | 否 | 有 |
-| 14 | [随便云](/posts/随便云/) | 10元 68G/月 | 是 | 有 |
-| 15 | [Edge-X](/posts/edge-x/) | 22.8元/月起 | 是 | 无 |
-| 16 | [环球梯](/posts/huanqiuti/) 新上 | 22元120GB/月 | 是 | 有 |
-| 17 | [神行加速](/posts/shenxing/) 新上 | 96元/年，60GB/月；23元120GB/月 | 否 | 无 |
-| 18 | [榴莲云](/posts/liulianyun/) 新上 | 24元 140GB/月；96元/年，60GB/月 | 是 | 有 |
-| 19 | [闪电鼠](/posts/shandianshu/) 新上 | 96元/年，60GB/30天 | 否 | 无 |
-| 20 | [全球云](/posts/全球云/) | 20元 120GB/月 | 是 | 有 |
-| 21 | [智联网络](/posts/zlwl-airport/) | 5元 500GB/月 | 是 | 无 |
-| 22 | [灯塔cloud](/posts/灯塔cloud/) | 10元 100G/月 | 否 | 无 |
-| 23 | [闪狐云](/posts/闪狐云/) | 20元 120G/月 | 是 | 无 |
-| 24 | [极连云](/posts/极连云/) | 96元 60GB/年 | 否 | 有 |
-| 25 | [唯兔云](/posts/唯兔云/) | 旧资料 79.9元/年、每月45GB，现价未核 | 否 | 有 |
-| 26 | [Danke](/posts/danke/) | 已停止推广，<a href="https://goflybit.com/#/register?code=7h1NCdM7" rel="sponsored nofollow noopener">前往 FlyBit</a> | — | — |
-| 27 | [CyberGuard](/posts/cyberguard/) | 18元 100G/月 | 否 | 有 |
-| 28 | [TNT](/posts/tnt/) | 30元 60GB/季 | 否 | 无 |
-| 29 | [锦云](/posts/jinyun-airport/) | 6元 50GB（月付） | 是 | 有 |
-| 30 | [superbiu](/posts/superbiu/) | 26元50GB/月（12/15 主站记录） | 否 | 无 |
-| 31 | [云图高速](/posts/yuntu-airport/) 新上 | 25元 150GB/月 | 是 | 有 |
-| 32 | [梦想云](/posts/梦想云/) | 8.8元 100GB/月 | 否 | 无 |
-| 33 | [加速啦](/posts/加速啦/) | 10元 80G/月 | 是 | 有 |
-| 34 | [寰宇云](/posts/huanyuyun/) | 18元 150GB/月 | 是 | 有 |
-| 35 | [百变小樱](/posts/百变小樱/) | 15元 100G/30天 | 是 | 无 |
-| 36 | [纵云梯](/posts/纵云梯/) | 10元 60G/30天 | 是 | 无 |
-| 37 | [Runway](/posts/runway/) | 9.9元 100G/月 | 否 | 有 |
-| 38 | [二猫云](/posts/ermaoyun/) | 16元 100G/月 | 否 | 有 |
-| 39 | [白羊星](/posts/白羊星/) | 12元 100G/月 | 否 | 有 |
-| 40 | [光速云](/posts/光速云/) | 99元 59GB/年 | 否 | 有 |
-| 41 | [掌中世界](/posts/掌中世界/) | 27元 150GB/30天（12/17 历史记录） | 否 | 有 |
-| 42 | [山水云](/posts/山水云/) | 14.99元 100G/月 | 是 | 有 |
-| 43 | [光年梯](/posts/光年梯/) | 18元 110G/月 | 否 | 无 |
-| 44 | [瞬云](/posts/瞬云/) | 8.25元 59G/月 | 是 | 无 |
-| 45 | [秒秒云](/posts/miaomiaoyun-airport/) | 14元 128GB/月 | 是 | 有 |
-| 46 | [跨界云](/posts/kuajiecloud-airport/) | 20元 120GB/月 | 是 | 无 |
-| 47 | [Firefly](/posts/firefly-airport/) | 96元 60GB/月（年付） | 否 | 有 |
-| 48 | [浪网](/posts/wangwang-airport/) | 30元 150GB/月 | 否 | 有 |
-| 49 | [梯子云（LadderCloud）](/posts/laddercloud/) | 25元 125GB/月 | 是 | 有 |
-| 50 | [无忧链接](/posts/wuyoulink/) | 12.92元 100GB/月 | 是 | 有 |
-| 51 | [ssone](/posts/ssone/) | 15元 128GB/月 | 否 | 有 |
-| 52 | [青云梯](/posts/青云梯/) | 8 元60g/月(年付) | 否 | 无 |
-| 53 | [老头vpn](/posts/老头vpn/) | 25元 150G/月 | 否 | 无 |
-| 54 | [99吧](/posts/99吧/) | 9.9元 70GB/月 | 否 | 有 |
-| 55 | [sogo云](/posts/sogoyun/) | 20元 150G/月 | 否 | 有 |
-| 56 | [Aladdin](/posts/aladdin/) | 30元 390G/半年 | 否 | 无 |
-| 57 | [一翻云](/posts/一翻云/) | 30元 150G/月 | 否 | 有 |
-| 58 | [速界](/posts/sujie/) | 25元/月 | 否 | 无 |
-| 59 | [边缘节点](/posts/bianyuanjiedian/) | 9元/月(年付45G) | 否 | 有 |
-| 60 | [好鸭云](/posts/好鸭云/) | 12元 100G/月 | 否 | 无 |
-| 61 | [影子云](/posts/影子云/) | 18.80元 150G/月 | 是 | 有 |
-| 62 | [xxai](/posts/xxai/) | 16.9元 100G/月 | 否 | 有 |
-| 63 | [快狸](/posts/kuaili/) | 10元 30G/月 | 否 | 有 |
-| 64 | [可信云](/posts/kexinyun/) | 9元 45GB/月 | 否 | 有 |
-| 65 | [暮光加速](/posts/twilight-airport/) | 20元 120GB/月 | 是 | 有 |
-| 66 | [隐形人](/posts/invisible-airport/) | 24元 144GB/月 | 是 | 有 |
-| 67 | [灵猫网络](/posts/civetnet-airport/) | 85元/年，每月45GB（12/22官网） | 是 | 有 |
-| 68 | [GW云洞](/posts/gw-cloud-tunnel/) 新上 | 15元 100GB/月 | 是 | 有 |
-| 69 | [Lumo](/posts/lumo/) | 119元/年365GiB/年；29元/月150GiB/月（资料价） | 需核客户端版本 | 未确认 |
+| 11 | [青云梯](/posts/青云梯/) | 8 元60g/月(年付) | 否 | 无 |
+| 12 | [智联网络](/posts/zlwl-airport/) | 5元 500GB/月 | 是 | 无 |
+| 13 | [Edge-X](/posts/edge-x/) | 22.8元/月起 | 是 | 无 |
+| 14 | [大哥云](/posts/大哥云/) | 19.9元 100G/月 | 是 | 无 |
+| 15 | [星岛梦](/posts/星岛梦/) | 16元 100G/月 | 否 | 有 |
+| 16 | [随便云](/posts/随便云/) | 10元 68G/月 | 是 | 有 |
+| 17 | [u1s1](/posts/机场推荐u1s1/) | 20元 120G/月 | 是 | 无 |
+| 18 | [影子云](/posts/影子云/) | 18.80元 150G/月 | 是 | 有 |
+| 19 | [GW云洞](/posts/gw-cloud-tunnel/) 新上 | 15元 100GB/月 | 是 | 有 |
+| 20 | [灯塔cloud](/posts/灯塔cloud/) | 10元 100G/月 | 否 | 无 |
+| 21 | [uuone](/posts/uuone/) | 19元 150GB/月 | 否 | 有 |
+| 22 | [Runway](/posts/runway/) | 9.9元 100G/月 | 否 | 有 |
+| 23 | [加速啦](/posts/加速啦/) | 10元 80G/月 | 是 | 有 |
+| 24 | [锦云](/posts/jinyun-airport/) | 6元 50GB（月付） | 是 | 有 |
+| 25 | [TNT](/posts/tnt/) | 30元 60GB/季 | 否 | 无 |
+| 26 | [全球云](/posts/全球云/) | 20元 120GB/月 | 是 | 有 |
+| 27 | [无忧链接](/posts/wuyoulink/) | 12.92元 100GB/月 | 是 | 有 |
+| 28 | [环球梯](/posts/huanqiuti/) 新上 | 22元120GB/月 | 是 | 有 |
+| 29 | [闪狐云](/posts/闪狐云/) | 20元 120G/月 | 是 | 无 |
+| 30 | [闪电鼠](/posts/shandianshu/) 新上 | 96元/年，60GB/30天 | 否 | 无 |
+| 31 | [灵猫网络](/posts/civetnet-airport/) | 85元/年，每月45GB（12/22官网） | 是 | 有 |
+| 32 | [极连云](/posts/极连云/) | 96元 60GB/年 | 否 | 有 |
+| 33 | [纵云梯](/posts/纵云梯/) | 10元 60G/30天 | 是 | 无 |
+| 34 | [梯子云（LadderCloud）](/posts/laddercloud/) | 25元 125GB/月 | 是 | 有 |
+| 35 | [速界](/posts/sujie/) | 25元/月 | 否 | 无 |
+| 36 | [Lumo](/posts/lumo/) | 119元/年365GiB/年；29元/月150GiB/月（资料价） | 需核客户端版本 | 未确认 |
+| 37 | [跨界云](/posts/kuajiecloud-airport/) | 20元 120GB/月 | 是 | 无 |
+| 38 | [榴莲云](/posts/liulianyun/) 新上 | 24元 140GB/月；96元/年，60GB/月 | 是 | 有 |
+| 39 | [山水云](/posts/山水云/) | 14.99元 100G/月 | 是 | 有 |
+| 40 | [光年梯](/posts/光年梯/) | 18元 110G/月 | 否 | 无 |
+| 41 | [神行加速](/posts/shenxing/) 新上 | 96元/年，60GB/月；23元120GB/月 | 否 | 无 |
+| 42 | [云图高速](/posts/yuntu-airport/) 新上 | 25元 150GB/月 | 是 | 有 |
+| 43 | [秒秒云](/posts/miaomiaoyun-airport/) | 14元 128GB/月 | 是 | 有 |
+| 44 | [隐形人](/posts/invisible-airport/) | 24元 144GB/月 | 是 | 有 |
+| 45 | [Firefly](/posts/firefly-airport/) | 96元 60GB/月（年付） | 否 | 有 |
+| 46 | [梦想云](/posts/梦想云/) | 8.8元 100GB/月 | 否 | 无 |
+| 47 | [二猫云](/posts/ermaoyun/) | 16元 100G/月 | 否 | 有 |
+| 48 | [一翻云](/posts/一翻云/) | 30元 150G/月 | 否 | 有 |
+| 49 | [寰宇云](/posts/huanyuyun/) | 18元 150GB/月 | 是 | 有 |
+| 50 | [superbiu](/posts/superbiu/) | 26元50GB/月（12/15 主站记录） | 否 | 无 |
+| 51 | [浪网](/posts/wangwang-airport/) | 30元 150GB/月 | 否 | 有 |
+| 52 | [可信云](/posts/kexinyun/) | 9元 45GB/月 | 否 | 有 |
+| 53 | [sogo云](/posts/sogoyun/) | 20元 150G/月 | 否 | 有 |
+| 54 | [边缘节点](/posts/bianyuanjiedian/) | 9元/月(年付45G) | 否 | 有 |
+| 55 | [掌中世界](/posts/掌中世界/) | 27元 150GB/30天（12/17 历史记录） | 否 | 有 |
+| 56 | [光速云](/posts/光速云/) | 99元 59GB/年 | 否 | 有 |
 
-> 顺序仅用于浏览，不是实测排名。点击名称查看详情、适用人群和风险边界。
+<details data-compare-group="unverified">
+<summary>暂未核实的机场（11 家，展开查看）</summary>
+
+以下入口的近期资料有待核实，暂不列在默认推荐列表；这不代表服务已停运。购买前请仔细核对。
+
+| 序号 | 名称与详情 | 套餐资料价 | 通用订阅 | 不限时套餐 |
+| ---: | --- | --- | :---: | :---: |
+| 57 | [迅达](/posts/迅达/) | 15元 120G/月 | 否 | 无 |
+| 58 | [唯兔云](/posts/唯兔云/) | 旧资料 79.9元/年、每月45GB，现价未核 | 否 | 有 |
+| 59 | [CyberGuard](/posts/cyberguard/) | 18元 100G/月 | 否 | 有 |
+| 60 | [白羊星](/posts/白羊星/) | 12元 100G/月 | 否 | 有 |
+| 61 | [瞬云](/posts/瞬云/) | 8.25元 59G/月 | 是 | 无 |
+| 62 | [99吧](/posts/99吧/) | 9.9元 70GB/月 | 否 | 有 |
+| 63 | [Aladdin](/posts/aladdin/) | 30元 390G/半年 | 否 | 无 |
+| 64 | [好鸭云](/posts/好鸭云/) | 12元 100G/月 | 否 | 无 |
+| 65 | [xxai](/posts/xxai/) | 16.9元 100G/月 | 否 | 有 |
+| 66 | [快狸](/posts/kuaili/) | 10元 30G/月 | 否 | 有 |
+| 67 | [暮光加速](/posts/twilight-airport/) | 20元 120GB/月 | 是 | 有 |
+
+</details>
+
+<details data-compare-group="other">
+<summary>其他入口（2 条，展开查看）</summary>
+
+| 序号 | 名称与详情 | 套餐资料价 | 通用订阅 | 不限时套餐 |
+| ---: | --- | --- | :---: | :---: |
+| 68 | [Danke](/posts/danke/) | 已停止推广，<a href="https://goflybit.com/#/register?code=7h1NCdM7" rel="sponsored nofollow noopener">前往 FlyBit</a> | — | — |
+| 69 | [ssone](/posts/ssone/) | 15元 128GB/月 | 否 | 有 |
+
+</details>
+
+> 默认顺序综合本站推广合作表现，不是速度或服务质量排名。点击名称查看详情、适用人群和风险边界。
 
 ## 先给结论
 

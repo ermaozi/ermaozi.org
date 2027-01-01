@@ -26,7 +26,7 @@ tags:
 
 > **避坑监控牌**
 >
-> 近期大量机场因机房清退频现跑路失联，为了防止踩坑，更多黑名单请查看 [👉 2025-2026翻墙机场跑路汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
+> 近期大量机场因机房清退频现跑路失联，为了防止踩坑，更多黑名单请查看 [👉 翻墙机场跑路与风险预警汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
 ## OKAC跑路最新消息 (2026年07月01日)
 
 用户反馈问题期间涉及的官网地址包括 `www.okanc.com`、`https://www.okads.top/`、`https://aff.okads.cc/`，均存在无法正常访问的情况。5月中旬至6月下旬，群内持续出现节点报红、连接不稳定、可连但不可用等报障。

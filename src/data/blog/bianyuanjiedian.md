@@ -1,5 +1,5 @@
 ---
-title: 2026 边缘节点机场评测：9元/月起，IPLC低门槛方案适合谁
+title: 2027 边缘节点机场评测：9元/月起，IPLC低门槛方案适合谁
 description: 边缘节点主打 IPLC 定位与低门槛年付。本文基于已知资料整理套餐选择建议、证据边界、风险提示和上手路径，帮你快速判断值不值得买。
 pubDatetime: '2026-06-01'
 modDatetime: '2026-06-01'
@@ -12,7 +12,7 @@ tags:
   - IPLC
   - 机场评测
 ---
-> **内容基准与时效说明**：本页是便于检索的实测笔记版本，事实与风险状态同步自二毛主站。单一地区、运营商或时段的结果不能外推到所有用户。
+> **内容基准与时效说明**：本页是便于检索的实测笔记版本，事实与风险状态同步自二毛主站。单一地区、运营商或时段的结果不能外推到所有用户。 套餐、活动与测速沿用原资料，2027 年实际情况请重新核对。
 >
 > 主站原文：[https://www.ermao.net/article/bianyuanjiedian/](https://www.ermao.net/article/bianyuanjiedian/)
 
@@ -100,7 +100,7 @@ tags:
 
 ## 更多机场推荐
 
-- [2026 机场推荐总表](https://www.ermao.net/posts/vpn/)
+- [2027 机场推荐总表](https://www.ermao.net/posts/vpn/)
 - [热门机场速览](https://www.ermao.net/airport/)
 
 ## 常见问题

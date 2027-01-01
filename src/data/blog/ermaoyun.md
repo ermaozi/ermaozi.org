@@ -1,5 +1,5 @@
 ---
-title: 2026 二猫云机场评测：20元100GB起，IPLC/IEPL新站怎么选
+title: 2027 二猫云机场评测：20元100GB起，IPLC/IEPL新站怎么选
 description: 二猫云机场怎么样？本文整理20元100GB起步套餐、IPLC/IEPL线路、自研客户端、测速样本、通用订阅限制和选购风险，适合想低成本观察新开机场的用户。
 pubDatetime: '2026-04-14'
 modDatetime: '2026-07-22'
@@ -10,7 +10,7 @@ tags:
   - IPLC
   - IEPL
 ---
-> **内容基准与时效说明**：本页是便于检索的实测笔记版本，事实与风险状态同步自二毛主站。单一地区、运营商或时段的结果不能外推到所有用户。
+> **内容基准与时效说明**：本页是便于检索的实测笔记版本，事实与风险状态同步自二毛主站。单一地区、运营商或时段的结果不能外推到所有用户。 套餐、活动与测速沿用原资料，2027 年实际情况请重新核对。
 >
 > 主站原文：[https://www.ermao.net/blog/ermaoyun/](https://www.ermao.net/blog/ermaoyun/)
 
@@ -104,7 +104,7 @@ tags:
 
 ## 延伸阅读
 
-- [2026年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
+- [2027年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
 
 - [热门便宜机场推荐](https://www.ermao.net/airport/)
 

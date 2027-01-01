@@ -28,7 +28,7 @@ XSUS官网经常无法访问，客服长时间不回复消息，telegram公告�
 
 > **避坑监控牌**
 >
-> 近期大量机场因机房清退频现跑路失联，为了防止踩坑，更多黑名单请查看 [👉 2025-2026翻墙机场跑路汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
+> 近期大量机场因机房清退频现跑路失联，为了防止踩坑，更多黑名单请查看 [👉 翻墙机场跑路与风险预警汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
 ## XSUS 机场跑路预警
 
 ### XSUS 机场主失联

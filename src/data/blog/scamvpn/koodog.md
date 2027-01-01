@@ -69,7 +69,7 @@ tags:
 
 ## 延伸阅读
 
-- [2025-2026翻墙机场跑路汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
+- [翻墙机场跑路与风险预警汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
 - [VPN机场推荐与避坑建议](https://www.ermao.net/posts/vpn)
 
 ## 信息来源、风险与更新说明

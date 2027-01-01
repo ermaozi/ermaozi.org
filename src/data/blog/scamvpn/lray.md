@@ -27,7 +27,7 @@ tags:
 
 > **避坑监控牌**
 >
-> 近期大量机场因机房清退频现跑路失联，为了防止踩坑，更多黑名单请查看 [👉 2025-2026翻墙机场跑路汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
+> 近期大量机场因机房清退频现跑路失联，为了防止踩坑，更多黑名单请查看 [👉 翻墙机场跑路与风险预警汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
 ## Lray 关键异常时间线
 
 ### 2026年2月底起：线路开始明显不稳定

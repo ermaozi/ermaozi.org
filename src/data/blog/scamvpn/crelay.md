@@ -22,7 +22,7 @@ tags:
 
 > **避坑监控牌**
 >
-> 近期大量机场因机房清退频现跑路失联，为了防止踩坑，更多黑名单请查看 [👉 2025-2026翻墙机场跑路汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
+> 近期大量机场因机房清退频现跑路失联，为了防止踩坑，更多黑名单请查看 [👉 翻墙机场跑路与风险预警汇总](https://www.ermao.net/scamvpn/jichang-paolu-huizong/)
 ## Crelay跑路最新消息 (2026年04月10日)
 
 据了解，Crelay的前身是Xrelay，倒闭后改名为Crelay并宣称开了专线。然而在涨价之后，节点反而变得更加不稳定。

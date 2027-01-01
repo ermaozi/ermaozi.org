@@ -166,7 +166,7 @@ tags:
 - [iOS Shadowrocket 使用教程](https://www.ermao.net/article/z747kgjd/)
 - [Windows Clash 安装教程](https://www.ermao.net/article/0gematwc/)
 - [macOS Clash Verge Rev 使用指南](https://www.ermao.net/article/6vxkmmuh/)
-- [2026 年机场推荐汇总](https://www.ermao.net/posts/vpn/)
+- [2027 年机场推荐汇总](https://www.ermao.net/posts/vpn/)
 - [热门机场速览](https://www.ermao.net/airport/)
 
 **资料与推广说明**

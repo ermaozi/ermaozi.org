@@ -1,5 +1,5 @@
 ---
-title: CocoDuck机场怎么样？17元100GB月付、免费试用与客户端（2026）
+title: CocoDuck机场怎么样？17元100GB月付、免费试用与客户端（2027）
 description: >-
   CocoDuck 公开套餐17元/月100GB、31元/月200GB、75元/月500GB，列出年付总价、免费试用条件、客户端选择与旧测速截图。
 pubDatetime: '2025-09-16'
